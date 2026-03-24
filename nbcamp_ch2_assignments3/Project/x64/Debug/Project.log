@@ -1,0 +1,4 @@
+﻿  Main.cpp
+C:\Users\User\Desktop\00_Root\03_Dev\01_Visual Studio\nbcamp_ch2_assignments3\Project\Main.cpp(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\User\Desktop\00_Root\03_Dev\01_Visual Studio\nbcamp_ch2_assignments3\Project\Main.cpp(7,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Project.vcxproj -> C:\Users\User\Desktop\00_Root\03_Dev\01_Visual Studio\nbcamp_ch2_assignments3\x64\Debug\Project.exe
